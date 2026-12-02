@@ -1,0 +1,1550 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SRDF | Sevagi Rural Development Foundation</title>
+
+<meta name="description" content="Sevagi Rural Development Foundation (SRDF), Villupuram, Tamil Nadu, India. Women empowerment, rural development, education, health, skill development and environmental awareness.">
+
+<meta name="keywords" content="SRDF, Sevagi, Rural Development Foundation, NGO, Villupuram, Tamil Nadu, Women Empowerment, Rural Development">
+
+<meta name="author" content="Sevagi Rural Development Foundation">
+
+<meta name="theme-color" content="#174f3a">
+
+<style>
+
+/* =========================
+   1. GLOBAL DESIGN
+========================= */
+
+:root {
+  --green: #174f3a;
+  --dark: #103829;
+  --gold: #c5a15a;
+  --cream: #f5f0e4;
+  --white: #ffffff;
+  --text: #343a35;
+  --light: #f8faf8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: var(--white);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 88%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section {
+  padding: 75px 0;
+}
+
+.section-title {
+  color: var(--green);
+  font-size: 32px;
+  margin-bottom: 15px;
+  line-height: 1.3;
+}
+
+.section-description {
+  max-width: 850px;
+  margin-bottom: 30px;
+}
+
+.gold-line {
+  width: 65px;
+  height: 4px;
+  background: var(--gold);
+  margin: 15px 0 25px;
+}
+
+
+/* =========================
+   2. TOP INFORMATION BAR
+========================= */
+
+.topbar {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 8px 15px;
+  font-size: 13px;
+}
+
+
+/* =========================
+   3. HEADER AND LOGO
+========================= */
+
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+.header-inner {
+  width: 92%;
+  max-width: 1350px;
+  margin: auto;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--green);
+}
+
+.brand-logo {
+  width: 82px;
+  height: 82px;
+  object-fit: contain;
+}
+
+.brand-text h1 {
+  font-size: 28px;
+  line-height: 1.3;
+  letter-spacing: 1px;
+}
+
+.brand-text p {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.3px;
+}
+
+.brand-text span {
+  color: #92733b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--dark);
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu-toggle {
+  display: none;
+  background: var(--green);
+  color: white;
+  border: none;
+  padding: 9px 14px;
+  font-size: 22px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+/* =========================
+   4. HERO SECTION
+========================= */
+
+.hero {
+  min-height: 530px;
+  display: flex;
+  align-items: center;
+  color: white;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(16,56,41,0.96),
+      rgba(23,79,58,0.72)
+    ),
+    url("https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=1800")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 780px;
+  padding: 90px 0;
+}
+
+.hero-tag {
+  color: #f1d79b;
+  letter-spacing: 2px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.hero h2 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero p {
+  font-size: 17px;
+  max-width: 700px;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 25px;
+  margin: 25px 10px 0 0;
+  background: var(--gold);
+  color: var(--dark);
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: white;
+  transform: translateY(-2px);
+}
+
+.button-outline {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+
+/* =========================
+   5. ABOUT SECTION
+========================= */
+
+.about {
+  background: var(--cream);
+}
+
+.about-text {
+  max-width: 950px;
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.fact-card {
+  background: white;
+  padding: 22px;
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+}
+
+.fact-card strong {
+  display: block;
+  color: var(--green);
+  margin-bottom: 5px;
+}
+
+
+/* =========================
+   6. VISION AND MISSION
+========================= */
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.vision-card {
+  padding: 30px;
+  background: var(--light);
+  border-radius: 8px;
+  border-top: 4px solid var(--gold);
+}
+
+.vision-card h3 {
+  color: var(--green);
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+
+/* =========================
+   7. OBJECTIVES
+========================= */
+
+.objectives-section {
+  background: var(--cream);
+}
+
+.objectives-list {
+  padding-left: 25px;
+  max-width: 1000px;
+}
+
+.objectives-list li {
+  padding: 8px 0;
+}
+
+
+/* =========================
+   8. PROGRAMMES
+========================= */
+
+.programme-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.programme-card {
+  padding: 25px;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  background: white;
+  transition: 0.3s;
+}
+
+.programme-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px #00000012;
+}
+
+.programme-icon {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.programme-card h3 {
+  color: var(--green);
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+
+/* =========================
+   9. PROJECTS
+========================= */
+
+.projects-section {
+  background: var(--cream);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.project-card {
+  padding: 23px;
+  background: white;
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+}
+
+.project-card h3 {
+  color: var(--green);
+  margin-bottom: 8px;
+}
+
+.note {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #665d4e;
+}
+
+
+/* =========================
+   10. IMPLEMENTATION
+========================= */
+
+.implementation-list {
+  padding-left: 24px;
+}
+
+.implementation-list li {
+  padding: 8px 0;
+}
+
+
+/* =========================
+   11. PARTNERSHIP
+========================= */
+
+.partnership {
+  background: var(--cream);
+}
+
+
+/* =========================
+   12. GALLERY
+========================= */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.gallery-item {
+  background: var(--light);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.gallery-item p {
+  padding: 14px;
+  font-weight: bold;
+  color: var(--green);
+}
+
+.gallery-placeholder {
+  min-height: 180px;
+  background: var(--cream);
+  display: grid;
+  place-items: center;
+  color: var(--green);
+  text-align: center;
+  padding: 20px;
+}
+
+
+/* =========================
+   13. CONTACT
+========================= */
+
+.contact {
+  background: var(--dark);
+  color: white;
+}
+
+.contact .section-title {
+  color: #f1d79b;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.contact h3 {
+  margin-bottom: 12px;
+  color: #f1d79b;
+}
+
+.contact a:not(.button) {
+  color: #f1d79b;
+}
+
+.contact p {
+  margin-bottom: 7px;
+}
+
+
+/* =========================
+   14. FOOTER
+========================= */
+
+footer {
+  background: #09291d;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  font-size: 13px;
+}
+
+footer strong {
+  color: #f1d79b;
+}
+
+
+/* =========================
+   15. WHATSAPP
+========================= */
+
+.whatsapp {
+  position: fixed;
+  bottom: 22px;
+  right: 20px;
+  background: #168b48;
+  color: white;
+  padding: 13px 19px;
+  border-radius: 30px;
+  font-weight: bold;
+  z-index: 1001;
+  box-shadow: 0 3px 10px #00000030;
+}
+
+
+/* =========================
+   16. MOBILE RESPONSIVENESS
+========================= */
+
+@media(max-width: 1000px) {
+
+  .header-inner {
+    flex-wrap: wrap;
+    padding: 12px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding-bottom: 12px;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  nav a {
+    padding: 11px 5px;
+    width: 100%;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .programme-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 650px) {
+
+  .container {
+    width: 90%;
+  }
+
+  .brand-logo {
+    width: 62px;
+    height: 62px;
+  }
+
+  .brand-text h1 {
+    font-size: 21px;
+  }
+
+  .brand-text p {
+    font-size: 9px;
+  }
+
+  .brand-text span {
+    font-size: 9px;
+  }
+
+  .hero {
+    min-height: 450px;
+  }
+
+  .hero h2 {
+    font-size: 37px;
+  }
+
+  .section {
+    padding: 52px 0;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+
+  .facts-grid,
+  .programme-grid,
+  .project-grid,
+  .vision-grid,
+  .contact-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .whatsapp {
+    right: 12px;
+    bottom: 12px;
+    font-size: 13px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+  Registered Trust | Established 2026 |
+  Villupuram, Tamil Nadu, India
+</div>
+
+
+<!-- HEADER -->
+
+<header>
+
+  <div class="header-inner">
+
+    <a href="#home" class="brand">
+
+      <img
+        src="assets/srdf-logo.png"
+        alt="SRDF Logo"
+        class="brand-logo"
+      >
+
+      <div class="brand-text">
+
+        <h1>SRDF | SEVAGI</h1>
+
+        <p>RURAL DEVELOPMENT FOUNDATION</p>
+
+        <span>Empowering Communities • Building Futures</span>
+
+      </div>
+
+    </a>
+
+    <button
+      class="menu-toggle"
+      onclick="toggleMenu()"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+      aria-controls="mainNav"
+    >
+      ☰
+    </button>
+
+    <nav id="mainNav">
+
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#about" onclick="closeMenu()">About Us</a>
+      <a href="#vision" onclick="closeMenu()">Vision & Mission</a>
+      <a href="#objectives" onclick="closeMenu()">Objectives</a>
+      <a href="#programmes" onclick="closeMenu()">Programmes</a>
+      <a href="#projects" onclick="closeMenu()">Projects</a>
+      <a href="#gallery" onclick="closeMenu()">Gallery</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+
+    </nav>
+
+  </div>
+
+</header>
+
+
+<main>
+
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+  <div class="container">
+
+    <div class="hero-content">
+
+      <div class="hero-tag">
+        SERVING COMMUNITIES SINCE 2026
+      </div>
+
+      <h2>
+        Empowering Communities.
+        Building Better Futures.
+      </h2>
+
+      <p>
+        Sevagi Rural Development Foundation (SRDF)
+        is committed to inclusive and sustainable
+        development through women empowerment,
+        rural development, education, healthcare,
+        skill development, agriculture and environmental
+        awareness.
+      </p>
+
+      <a href="#about" class="button">
+        Discover SRDF
+      </a>
+
+      <a href="#contact" class="button button-outline">
+        Contact Us
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+
+  <div class="container">
+
+    <h2 class="section-title">About Our Organization</h2>
+
+    <div class="gold-line"></div>
+
+    <div class="about-text">
+
+      <p>
+        Sevagi Rural Development Foundation (SRDF)
+        is a registered trust established in 2026,
+        committed to promoting inclusive, sustainable
+        and community-oriented development.
+      </p>
+
+      <br>
+
+      <p>
+        The Foundation works towards improving
+        the quality of life of underprivileged and
+        underserved communities through initiatives
+        focused on women's empowerment, livelihood
+        development, child protection, education,
+        disability inclusion, healthcare and senior
+        citizen welfare.
+      </p>
+
+      <br>
+
+      <p>
+        SRDF aims to collaborate with Government
+        Departments, Bankers, Local Bodies,
+        Educational Institutions, Healthcare
+        Organizations, CSR Foundations and other
+        development organizations to implement
+        need-based programmes.
+      </p>
+
+    </div>
+
+
+    <div class="facts-grid">
+
+      <div class="fact-card">
+        <strong>Organization</strong>
+        Sevagi Rural Development Foundation (SRDF)
+      </div>
+
+      <div class="fact-card">
+        <strong>Legal Status</strong>
+        Registered Trust
+      </div>
+
+      <div class="fact-card">
+        <strong>Established</strong>
+        2026
+      </div>
+
+      <div class="fact-card">
+        <strong>Registration Number</strong>
+        4/42/2026
+      </div>
+
+      <div class="fact-card">
+        <strong>DARPAN ID</strong>
+        TN/2026/1280639
+      </div>
+
+      <div class="fact-card">
+        <strong>PAN</strong>
+        ABQTS0978J
+      </div>
+
+      <div class="fact-card">
+        <strong>Founder</strong>
+        Mrs. N. Kalaiyarasi
+      </div>
+
+      <div class="fact-card">
+        <strong>Registered Office</strong>
+        Villupuram, Tamil Nadu, India
+      </div>
+
+      <div class="fact-card">
+        <strong>Phone</strong>
+        9843464967
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- VISION AND MISSION -->
+
+<section class="section" id="vision">
+
+  <div class="container">
+
+    <div class="vision-grid">
+
+      <div class="vision-card">
+
+        <h3>Our Vision</h3>
+
+        <p>
+          To build an inclusive and equitable society
+          where every individual has access to education,
+          healthcare, livelihood opportunities, social
+          protection and equal rights, irrespective of
+          gender, age, disability or economic background.
+        </p>
+
+      </div>
+
+      <div class="vision-card">
+
+        <h3>Our Mission</h3>
+
+        <p>
+          To work with communities and development
+          partners to promote sustainable livelihoods,
+          strengthen rural institutions, empower women
+          and youth, improve awareness of public welfare
+          opportunities, support education and health
+          initiatives, and protect the environment.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- OBJECTIVES -->
+
+<section class="section objectives-section" id="objectives">
+
+  <div class="container">
+
+    <h2 class="section-title">Our Core Objectives</h2>
+
+    <div class="gold-line"></div>
+
+    <ol class="objectives-list">
+
+      <li>
+        Promote women's empowerment, gender equality
+        and economic independence.
+      </li>
+
+      <li>
+        Reduce poverty through livelihood development,
+        employment and entrepreneurship.
+      </li>
+
+      <li>
+        Improve access to quality education and
+        literacy opportunities.
+      </li>
+
+      <li>
+        Promote community healthcare, nutrition
+        and preventive health awareness.
+      </li>
+
+      <li>
+        Protect children's rights and promote their
+        education, health and overall development.
+      </li>
+
+      <li>
+        Support persons with disabilities and
+        senior citizens through inclusive welfare.
+      </li>
+
+      <li>
+        Facilitate awareness and access to eligible
+        State and Central Government welfare schemes.
+      </li>
+
+      <li>
+        Promote sustainable agriculture,
+        environmental awareness and rural development.
+      </li>
+
+      <li>
+        Establish partnerships with Government
+        agencies, CSR organizations and development
+        institutions.
+      </li>
+
+    </ol>
+
+  </div>
+
+</section>
+
+
+<!-- PROGRAMMES -->
+
+<section class="section" id="programmes">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Our Thematic Programme Areas
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <p class="section-description">
+      SRDF focuses on community development and
+      sustainable opportunities through the following
+      thematic programme areas.
+    </p>
+
+    <div class="programme-grid">
+
+      <div class="programme-card">
+        <div class="programme-icon">👩</div>
+        <h3>Women Empowerment</h3>
+        <p>
+          Leadership, rights awareness, financial literacy,
+          entrepreneurship, livelihood development and
+          self-help group awareness.
+        </p>
+      </div>
+
+      <div class="programme-card">
+        <div class="programme-icon">🌾</div>
+        <h3>Rural Development & Livelihoods</h3>
+        <p>
+          Village-level needs assessment, livelihood
+          awareness, micro-enterprise orientation and
+          community development planning.
+        </p>
+      </div>
+
+      <div class="programme-card">
+        <div class="programme-icon">🏛️</div>
+        <h3>Government Welfare Awareness</h3>
+        <p>
+          Awareness of welfare schemes, eligibility,
+          benefits, required documents and official
+          application procedures.
+        </p>
+      </div>
+
+      <div class="programme-card">
+        <div class="programme-icon">💻</div>
+        <h3>Skill Development & Youth</h3>
+        <p>
+          Digital literacy, communication, employability,
+          vocational training partnerships and career
+          guidance.
+        </p>
+      </div>
+
+      <div class="programme-card">
+        <div class="programme-icon">📚</div>
+        <h3>Education</h3>
+        <p>
+          Learning support, digital education,
+          foundational skills, parent engagement
+          and scholarship awareness.
+        </p>
+      </div>
+
+      <div class="programme-card">
+        <div class="programme-icon">❤️</div>
+        <h3>Health & Community Well-being</h3>
+        <p>
+          Preventive healthcare, nutrition, hygiene,
+          sanitation and health awareness with
+          qualified partners.
+        </p>
+      </div>
+
+      <div class="programme-card">
+        <div class="programme-icon">🌱</div>
+        <h3>Agriculture & Farmer Development</h3>
+        <p>
+          Sustainable farming, soil health,
+          water efficiency, farmer awareness
+          and climate-resilient agriculture.
+        </p>
+      </div>
+
+      <div class="programme-card">
+        <div class="programme-icon">🌳</div>
+        <h3>Environment & Natural Resources</h3>
+        <p>
+          Tree growing, biodiversity, water conservation,
+          waste management and environmental education.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROPOSED PROJECTS -->
+
+<section class="section projects-section" id="projects">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Proposed Projects & Activities
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <p>
+      The Foundation intends to develop the following
+      initiatives based on community needs, resources
+      and institutional partnerships.
+    </p>
+
+    <div class="project-grid">
+
+      <div class="project-card">
+        <h3>Women's Livelihood and Enterprise Initiative</h3>
+        <p>
+          Training-needs assessment, financial literacy
+          awareness, enterprise orientation and
+          partner referrals.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Rural Welfare Scheme Awareness Camps</h3>
+        <p>
+          Village-level sessions explaining welfare
+          schemes, eligibility and official
+          application channels.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Youth Skills and Employability Programme</h3>
+        <p>
+          Digital skills, employability sessions,
+          career guidance and recognized training
+          provider referrals.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Education and Learning Support Initiative</h3>
+        <p>
+          Community learning awareness, parent
+          engagement and education support
+          information.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Healthy Village Awareness Programme</h3>
+        <p>
+          Nutrition, sanitation and preventive health
+          awareness with qualified local partners.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Village Agriculture Resource Programme</h3>
+        <p>
+          Farmer meetings, practical learning and
+          technical referrals on sustainable agriculture.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Green Village and Water Conservation Campaign</h3>
+        <p>
+          Community-led tree growing, water conservation
+          and waste management awareness.
+        </p>
+      </div>
+
+    </div>
+
+    <p class="note">
+      Note: These are proposed programme directions.
+      They should not be interpreted as completed
+      activities or achievements.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- IMPLEMENTATION -->
+
+<section class="section" id="implementation">
+
+  <div class="container">
+
+    <h2 class="section-title">Our Implementation Approach</h2>
+
+    <div class="gold-line"></div>
+
+    <ol class="implementation-list">
+
+      <li>
+        <strong>Community Assessment:</strong>
+        Understand local priorities through community
+        consultations and discussions.
+      </li>
+
+      <li>
+        <strong>Programme Design:</strong>
+        Define objectives, beneficiaries, activities,
+        timelines and measurable indicators.
+      </li>
+
+      <li>
+        <strong>Partnership:</strong>
+        Engage relevant government departments,
+        technical experts and institutions.
+      </li>
+
+      <li>
+        <strong>Implementation:</strong>
+        Deliver activities through trained personnel,
+        qualified resource persons and community
+        participation.
+      </li>
+
+      <li>
+        <strong>Monitoring:</strong>
+        Maintain activity records, attendance,
+        beneficiary feedback and output data.
+      </li>
+
+      <li>
+        <strong>Review and Reporting:</strong>
+        Review progress against agreed indicators
+        and prepare reports.
+      </li>
+
+    </ol>
+
+    <br><br>
+
+    <h2 class="section-title">Geographic Focus & Beneficiaries</h2>
+
+    <p>
+      SRDF's registered office is in Villupuram,
+      Tamil Nadu. Initial outreach may prioritize
+      Villupuram District and nearby rural communities,
+      based on identified needs, organizational
+      capacity and available partnerships.
+    </p>
+
+    <br>
+
+    <p>
+      Potential beneficiary groups include rural women,
+      self-help group members, unemployed youth,
+      children, students, small and marginal farmers,
+      agricultural workers and economically vulnerable
+      households.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- PARTNERSHIP AND GOVERNANCE -->
+
+<section class="section partnership">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Partnership & Collaboration
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <p>
+      SRDF welcomes discussions with relevant State
+      and Central Government Departments, Bankers,
+      local bodies, agricultural and educational
+      institutions, universities, technical agencies,
+      registered NGOs, CSR foundations and
+      community-based organizations.
+    </p>
+
+    <br>
+
+    <h2 class="section-title">
+      Governance, Transparency & Accountability
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <ul class="objectives-list">
+
+      <li>
+        Operate in accordance with the Trust Deed
+        and applicable laws.
+      </li>
+
+      <li>
+        Maintain appropriate books of account,
+        receipts, vouchers and bank records.
+      </li>
+
+      <li>
+        Use funds only for approved organizational
+        and charitable purposes.
+      </li>
+
+      <li>
+        Maintain beneficiary information responsibly
+        and protect personal information.
+      </li>
+
+      <li>
+        Adopt appropriate approval and procurement
+        procedures.
+      </li>
+
+      <li>
+        Complete applicable statutory filings,
+        audits and reporting requirements.
+      </li>
+
+    </ul>
+
+    <br>
+
+    <h2 class="section-title">
+      Monitoring, Evaluation & Learning
+    </h2>
+
+    <p>
+      SRDF intends to use activity records, attendance
+      registers, beneficiary feedback, field observations
+      and periodic reviews to assess programme progress
+      and identify improvements.
+    </p>
+
+    <br>
+
+    <h2 class="section-title">
+      Organizational Development Priorities
+    </h2>
+
+    <ul class="objectives-list">
+
+      <li>
+        Strengthen administrative and financial
+        management systems.
+      </li>
+
+      <li>
+        Develop a qualified network of technical
+        resource persons and partners.
+      </li>
+
+      <li>
+        Prepare project proposals, budgets and
+        monitoring frameworks.
+      </li>
+
+      <li>
+        Build community relationships and conduct
+        structured needs assessments.
+      </li>
+
+      <li>
+        Complete applicable registration and
+        compliance requirements.
+      </li>
+
+    </ul>
+
+  </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="section" id="gallery">
+
+  <div class="container">
+
+    <h2 class="section-title">Our Activity Photo Gallery</h2>
+
+    <div class="gold-line"></div>
+
+    <p class="section-description">
+      Photographs of awareness programmes, community
+      meetings, field activities and development
+      initiatives will be featured here as SRDF
+      conducts activities.
+    </p>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <p>Activity photographs will be added here.</p>
+        </div>
+        <p>Community Activities</p>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <p>Activity photographs will be added here.</p>
+        </div>
+        <p>Women Empowerment</p>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <p>Activity photographs will be added here.</p>
+        </div>
+        <p>Rural Development</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Contact Sevagi Rural Development Foundation
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <div class="contact-grid">
+
+      <div>
+
+        <h3>Registered Office</h3>
+
+        <p>
+          No.59, Kalaignar Karunanidhi Street,<br>
+          Chennai Main Road,<br>
+          Villupuram - 605602,<br>
+          Tamil Nadu, India.
+        </p>
+
+        <br>
+
+        <p>
+          <strong>Founder:</strong>
+          Mrs. N. Kalaiyarasi
+        </p>
+
+        <p>
+          <strong>Phone:</strong>
+          <a href="tel:+919843464967">
+            +91 98434 64967
+          </a>
+        </p>
+
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:srdf11@gmail.com">
+            srdf11@gmail.com
+          </a>
+        </p>
+
+        <br>
+
+        <a
+          class="button"
+          href="https://www.google.com/maps/search/?api=1&query=No.59+Kalaignar+Karunanidhi+Street+Villupuram+605602+Tamil+Nadu+India"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Find Our Location
+        </a>
+
+      </div>
+
+
+      <div>
+
+        <h3>Our Trustees</h3>
+
+        <p>Mrs. M. Kavitha</p>
+        <p>Mrs. B. Sasikala</p>
+        <p>Mrs. J. Gunavathy</p>
+        <p>Mrs. V. Revathy</p>
+
+        <br>
+
+        <h3>Connect With SRDF</h3>
+
+        <p>
+          We welcome discussions regarding community
+          development, institutional partnerships,
+          project proposals and programme collaboration.
+        </p>
+
+        <br>
+
+        <a
+          class="button"
+          href="mailto:srdf11@gmail.com?subject=Enquiry%20-%20SRDF"
+        >
+          Send an Enquiry
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+  <strong>
+    SRDF | Sevagi Rural Development Foundation
+  </strong>
+
+  <p>Villupuram, Tamil Nadu, India</p>
+
+  <p>
+    Women Empowerment | Rural Development |
+    Education | Health | Environment
+  </p>
+
+  <br>
+
+  <p>
+    © 2026 Sevagi Rural Development Foundation.
+    All Rights Reserved.
+  </p>
+
+</footer>
+
+
+<!-- WHATSAPP BUTTON -->
+
+<a
+  class="whatsapp"
+  href="https://wa.me/919843464967"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Contact SRDF on WhatsApp"
+>
+  WhatsApp Us
+</a>
+
+
+<!-- MOBILE MENU SCRIPT -->
+
+<script>
+
+function toggleMenu() {
+
+  const nav = document.getElementById("mainNav");
+  const button = document.querySelector(".menu-toggle");
+
+  nav.classList.toggle("active");
+
+  button.setAttribute(
+    "aria-expanded",
+    nav.classList.contains("active")
+  );
+
+}
+
+function closeMenu() {
+
+  const nav = document.getElementById("mainNav");
+  const button = document.querySelector(".menu-toggle");
+
+  nav.classList.remove("active");
+
+  button.setAttribute("aria-expanded", "false");
+
+}
+
+</script>
+
+</body>
+</html>
